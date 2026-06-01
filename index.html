@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NY Professional Corporation Portal</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+<h1>NY Professional Corporation Portal</h1>
+<button onclick="window.print()">Print Form</button>
+<button onclick="saveData()">Save Locally</button>
+</header>
+
+<div class="container">
+<div class="panel">
+<h2>Certificate of Incorporation</h2>
+
+<label>Corporation Name</label>
+<input id="corpName">
+
+<label>Profession</label>
+<input id="profession">
+
+<h3>Shareholder / Director / Officer</h3>
+<label>Name</label>
+<input id="shareholderName">
+
+<label>Residence Address</label>
+<input id="address">
+
+<label>License Number</label>
+<input id="license">
+
+<label>County</label>
+<input id="county">
+
+<label>Service of Process Address</label>
+<textarea id="processAddress"></textarea>
+
+<h3>Incorporator</h3>
+<label>Name</label>
+<input id="incorporator">
+
+<label>Address</label>
+<textarea id="incAddress"></textarea>
+</div>
+
+<div class="panel">
+<h2>Live Summary</h2>
+<div id="summary"></div>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
